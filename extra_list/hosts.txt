@@ -21777,7 +21777,6 @@
 0.0.0.0	cdn.blisspointmedia.com
 0.0.0.0	personalization.bloomberg.com
 0.0.0.0	tracking.bloomberg.com
-0.0.0.0	cdn.bluebillywig.com
 0.0.0.0	vms.bluebillywig.com
 0.0.0.0	bluecava.com
 0.0.0.0	ads.bluecava.com
@@ -26060,7 +26059,6 @@
 0.0.0.0	app-7101fcd60945d6ec.mobileapi.usebutton.com
 0.0.0.0	cdn.usefathom.com
 0.0.0.0	geocode.usefomo.com
-0.0.0.0	www.usefomo.com
 0.0.0.0	segment.api.useinsider.com
 0.0.0.0	api.userleap.com
 0.0.0.0	cdn4.userzoom.com
@@ -29459,6 +29457,7 @@
 0.0.0.0	a.bitmango.com
 0.0.0.0	analytics.bkav.com.vn
 0.0.0.0	us.bksn.se
+0.0.0.0	cdn.bluebillywig.com
 0.0.0.0	theatlantic.blueconic.net
 0.0.0.0	blueserving.com
 0.0.0.0	em.bm23.com
@@ -30000,6 +29999,7 @@
 0.0.0.0	ads-sdk.upltv.com
 0.0.0.0	single.upsight-api.com
 0.0.0.0	app-796db8a17c48a13b.mobileapi.usebutton.com
+0.0.0.0	www.usefomo.com
 0.0.0.0	mobileanalytics.useinsider.com
 0.0.0.0	cookiea1.veinteractive.com
 0.0.0.0	cookiee1.veinteractive.com
