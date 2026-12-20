@@ -6235,3 +6235,9 @@ acfeedbackws.icloud.com
 feedbackws.icloud.com.cn
 feedbackws.fe.apple-dns.cn
 feedbackws.fe2.apple-dns.net
+radarsubmissions.apple.com
+banners.itunes.apple.com
+news-analytics-events.apple.com
+feedbackws.fe.apple-dns.net
+pancake.apple.com
+dzc-metrics.mzstatic.com

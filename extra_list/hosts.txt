@@ -144155,3 +144155,9 @@
 0.0.0.0	feedbackws.icloud.com.cn
 0.0.0.0	feedbackws.fe.apple-dns.cn
 0.0.0.0	feedbackws.fe2.apple-dns.net
+0.0.0.0	radarsubmissions.apple.com
+0.0.0.0	banners.itunes.apple.com
+0.0.0.0	news-analytics-events.apple.com
+0.0.0.0	feedbackws.fe.apple-dns.net
+0.0.0.0	pancake.apple.com
+0.0.0.0	dzc-metrics.mzstatic.com
